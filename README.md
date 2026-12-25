@@ -16,6 +16,8 @@ Samplotron is a standalone hardware sampler played with an external MIDI control
 
 For a walkthrough with screen photos, see the [musician's manual](docs/manual.md). Firmware binaries are available in the [latest main release](https://github.com/jakubthedeveloper/Samplotron/releases/tag/main-latest).
 
+Building your own audio device? [Embedded Audio Tips](https://jakubthedeveloper.github.io/EmbeddedAudioTips/) collects problems met along the way, with diagrams and ways to solve them.
+
 ## Technical Details
 
 Samplotron uses an ESP32 with PSRAM, built with the `esp-wrover-kit` PlatformIO board configuration, and an ES8388 audio codec. It plays mono PCM16 WAV files at 44.1 kHz through a shared 32-voice engine. Assigned samples are preloaded into PSRAM when they fit; the rest stream from SD.
